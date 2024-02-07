@@ -28,15 +28,17 @@ Values, types en operators
 ![MicrosoftTeams-image (32)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/9b87bb46-f4fc-4f9a-bc49-bb5a5451d429)
 ![MicrosoftTeams-image (33)2](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/aeb69260-1fc2-4da2-9360-94d0aaa28244)
 
-
-
-
-
-
 # Ontwerpen
 
 ## Maandag 05/02/2024
 
 # Bouwen
+
+## Maandag 05/02/2024
+
+![Screenshot 2024-02-07 094055 1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/ca309d0c-a5ee-40fc-9744-07c61e60b61b)
+![Screenshot 2024-02-07 0941102](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/5d91f553-e0de-4621-b885-ed9028a59019)
+
+
 # Integreren
 # Testen

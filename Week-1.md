@@ -17,6 +17,7 @@ Hygraph: CMS
 Interface open database
 
 Clinet-side: Html, Css en Javascript.
+
 Server-side: PHP, Paython,Java, C# en meer.
 
 ![MicrosoftTeams-image (31)3](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/186643f9-a72e-4c33-848d-1af00f77c8bc)

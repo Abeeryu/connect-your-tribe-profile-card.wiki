@@ -6,7 +6,9 @@ Voor deze sprint moet ik mijn visitekaartje redesignen met Node en data uit de [
 
 Wij begonnen met de oude visitekaartje met Node te maken en daarna gaan we een nieuwe designen en ontwerpen.
 
-We begonnen eerste met node.js te downloaden en daarna terminal openen door de toetscombinatie ^` (control + `) te gebruiken. Daarna npm install en dan enter.
+Ik heb mijn Id in de member opgezocht [Directus](https://fdnd.directus.app/items/person/) en daarna in het admin formulier ingevuld [whois.fdnd.nl](https://whois.fdnd.nl/admin)
+
+Daarna hebben we de node.js gedownloaden en daarna terminal openen door de toetscombinatie ^` (control + `) te gebruiken. Daarna npm install en dan enter.
 
 ### De college dat we hebben gekregen was over:
 HET DATA DRIVEN WEB:

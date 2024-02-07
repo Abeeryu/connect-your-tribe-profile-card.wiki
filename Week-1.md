@@ -11,7 +11,7 @@ Ik heb mijn Id in de member opgezocht [Directus](https://fdnd.directus.app/items
 Daarna hebben we de node.js gedownloaden en daarna terminal openen door de toetscombinatie ^` (control + `) te gebruiken. Daarna npm install en dan enter.
 
 ### De college dat we hebben gekregen was over:
-HET DATA DRIVEN WEB:
+### Het data driven web:
 
 Hygraph: CMS
 Interface open database
@@ -24,8 +24,8 @@ Server-side: PHP, Paython,Java, C# en meer.
 ## Dinsdag 07/02/2024
 
 ### De college dat we hebben gekregen was over:
-JS STRUCT
-Values, types en operators
+### JS STRUCT
+### Values, types en operators
 
 ![MicrosoftTeams-image (32)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/9b87bb46-f4fc-4f9a-bc49-bb5a5451d429)
 ![MicrosoftTeams-image (33)2](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/aeb69260-1fc2-4da2-9360-94d0aaa28244)

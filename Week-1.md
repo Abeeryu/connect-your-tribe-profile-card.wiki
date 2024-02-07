@@ -37,7 +37,12 @@ Server-side: PHP, Paython,Java, C# en meer.
 
 ## Maandag 05/02/2024
 
+Ik heb hier mijn oude visitekaartje gezet en gemaakt met Node.
+
 ![Screenshot 2024-02-07 094055 1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/ca309d0c-a5ee-40fc-9744-07c61e60b61b)
+
+Hier heb ik mijn id nummer gezet om het te laten werken.
+
 ![Screenshot 2024-02-07 0941102](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/5d91f553-e0de-4621-b885-ed9028a59019)
 
 

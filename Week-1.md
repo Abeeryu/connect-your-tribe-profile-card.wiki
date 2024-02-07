@@ -45,6 +45,10 @@ Hier heb ik mijn id nummer gezet om het te laten werken.
 
 ![Screenshot 2024-02-07 0941102](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/5d91f553-e0de-4621-b885-ed9028a59019)
 
-
 # Integreren
+
+## Maandag 05/02/2024
+
+Als laatste heb ik het live gezet via Cyclic.
+
 # Testen

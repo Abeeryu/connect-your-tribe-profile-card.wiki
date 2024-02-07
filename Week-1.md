@@ -1,20 +1,42 @@
 # Analyseren
 
+## Maandag 05/02/2024
+
 Voor deze sprint moet ik mijn visitekaartje redesignen met Node en data uit de [whois.fdnd.nl](https://whois.fdnd.nl/) API.
 
 Wij begonnen met de oude visitekaartje met Node te maken en daarna gaan we een nieuwe designen en ontwerpen.
 
-We begonnen eerste met node.js te downloaden en daarna terminal openen door de toetscombinatie ^` (control + `) te gebruiken
+We begonnen eerste met node.js te downloaden en daarna terminal openen door de toetscombinatie ^` (control + `) te gebruiken. Daarna npm install en dan enter.
 
-![Screenshot 2024-02-07 094055](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/41552027-9894-43fa-a30d-4ce33a657f84)
+### De college dat we hebben gekregen was over:
+HET DATA DRIVEN WEB:
 
-![Screenshot 2024-02-07 094110](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/e01d94c8-36c4-4bcd-8cea-08b397259f7e)
+Hygraph: CMS
+Interface open database
+
+Clinet-side: Html, Css en Javascript.
+Server-side: PHP, Paython,Java, C# en meer.
+
+![MicrosoftTeams-image (31)3](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/186643f9-a72e-4c33-848d-1af00f77c8bc)
+
+## Dinsdag 07/02/2024
+
+### De college dat we hebben gekregen was over:
+JS STRUCT
+Values, types en operators
+
+![MicrosoftTeams-image (32)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/9b87bb46-f4fc-4f9a-bc49-bb5a5451d429)
+![MicrosoftTeams-image (33)2](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/aeb69260-1fc2-4da2-9360-94d0aaa28244)
+
 
 
 
 
 
 # Ontwerpen
+
+## Maandag 05/02/2024
+
 # Bouwen
 # Integreren
 # Testen

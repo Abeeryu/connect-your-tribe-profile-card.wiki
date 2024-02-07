@@ -1,1 +1,5 @@
-qw
+# Analyseren
+# Ontwerpen
+# Bouwen
+# Integreren
+# Testen

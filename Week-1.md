@@ -32,6 +32,12 @@ Server-side: PHP, Paython,Java, C# en meer.
 ![MicrosoftTeams-image (32)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/9b87bb46-f4fc-4f9a-bc49-bb5a5451d429)
 ![MicrosoftTeams-image (33)2](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/aeb69260-1fc2-4da2-9360-94d0aaa28244)
 
+## Ontwerpen:
+
+### Schets:
+
+Op woensdag begon ik met ideen te verzamelen over het maken van een nieuwe visitekaartje. Ik heb wat schetsen gemaakt.
+
 ## Bouwen:
 
 Ik heb hier mijn oude visitekaartje gezet en gemaakt met Node.

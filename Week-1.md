@@ -61,3 +61,10 @@ Ik ga een font gebruiken en het is Montserrat. Ik heb hem via [googlefonts](http
 Ik ben nog niet zeker over de kleur. Ik twijfel nog tussen groen of blue.
 
 # Donderdag 09/02/2024
+
+## Bouwen
+
+![Screenshot 2024-02-09 012502](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/382eb756-eeb9-4b96-bff5-352dad8de3b0)
+:
+
+

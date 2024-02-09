@@ -1,6 +1,6 @@
 # Maandag 05/02/2024
 
-## Analyseren
+## Analyseren:
 
 Voor deze sprint moet ik mijn visitekaartje redesignen met Node en data uit de [whois.fdnd.nl](https://whois.fdnd.nl/) API.
 
@@ -22,22 +22,6 @@ Server-side: PHP, Paython,Java, C# en meer.
 
 ![MicrosoftTeams-image (31)3](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/186643f9-a72e-4c33-848d-1af00f77c8bc)
 
-# Woensdag 07/02/2024
-
-## Analyseren
-
-### Aantekening presentatie:
-### JS Struct: Values, types en operators
-
-![MicrosoftTeams-image (32)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/9b87bb46-f4fc-4f9a-bc49-bb5a5451d429)
-![MicrosoftTeams-image (33)2](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/aeb69260-1fc2-4da2-9360-94d0aaa28244)
-
-## Ontwerpen:
-
-### Schets:
-
-Op woensdag begon ik met ideen te verzamelen over het maken van een nieuwe visitekaartje. Ik heb wat schetsen gemaakt.
-
 ## Bouwen:
 
 Ik heb hier mijn oude visitekaartje gezet en gemaakt met Node.
@@ -48,6 +32,30 @@ Hier heb ik mijn id nummer gezet om het te laten werken.
 
 ![Screenshot 2024-02-07 0941102](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/5d91f553-e0de-4621-b885-ed9028a59019)
 
-## Integreren
+# Woensdag 08/02/2024
 
-Als laatste heb ik het live gezet via Cyclic.
+## Analyseren:
+
+### Aantekening presentatie:
+### JS Struct: Values, types en operators
+
+![MicrosoftTeams-image (32)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/9b87bb46-f4fc-4f9a-bc49-bb5a5451d429)
+
+![MicrosoftTeams-image (33)2](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/aeb69260-1fc2-4da2-9360-94d0aaa28244)
+
+## Ontwerpen:
+
+### Schets:
+
+Op woensdag begon ik met ideen te verzamelen over het maken van een nieuwe visitekaartje. Ik wilde iets simple en leuk om te doen, daarom heb heb ik voor hover gekozen.
+Mijn idee is om een ronde container met een foto van mij erin. Als je op de foto hoevert, dan verandert de ronde container naar een rechthoek met mijn foto en info. Ook ga ik icons gebruiken om naar mijn githup en linkedin te gaan kijken.
+
+### Font:
+
+Ik ga een font gebruiken en het is Montserrat. Ik heb hem via [googlefonts](https://fonts.google.com/selection/embed) downloaden.
+
+### Kleur:
+
+Ik ben nog niet zeker over de kleur. Ik twijfel nog tussen groen of blue.
+
+# Donderdag 09/02/2024

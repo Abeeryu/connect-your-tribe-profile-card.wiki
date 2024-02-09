@@ -50,6 +50,8 @@ Hier heb ik mijn id nummer gezet om het te laten werken.
 Op woensdag begon ik met ideen te verzamelen over het maken van een nieuwe visitekaartje. Ik wilde iets simple en leuk om te doen, daarom heb heb ik voor hover gekozen.
 Mijn idee is om een ronde container met een foto van mij erin. Als je op de foto hoevert, dan verandert de ronde container naar een rechthoek met mijn foto en info. Ook ga ik icons gebruiken om naar mijn githup en linkedin te gaan kijken.
 
+![MicrosoftTeams-image (30)1](https://github.com/Abeeryu/connect-your-tribe-profile-card/assets/144008500/1d0214a6-b699-4f70-b6d3-dd6385c23eed)
+
 ### Font:
 
 Ik ga een font gebruiken en het is Montserrat. Ik heb hem via [googlefonts](https://fonts.google.com/selection/embed) downloaden.
